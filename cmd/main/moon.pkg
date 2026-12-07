@@ -1,0 +1,6 @@
+import {
+  "ksmeo68/cjkwidth",
+  "moonbitlang/core/env",
+}
+
+pkgtype(kind: "executable")

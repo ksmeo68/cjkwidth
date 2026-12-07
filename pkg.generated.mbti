@@ -1,0 +1,32 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "ksmeo68/cjkwidth"
+
+// Values
+pub fn align(String, Int32, align? : Align, fill? : Char) -> String
+
+pub fn char_width(Char) -> Int32
+
+pub fn execute(Array[String]) -> Result[String, String]
+
+pub fn max_line_width(String) -> Int32
+
+pub fn truncate(String, Int32, ellipsis? : String) -> String
+
+pub fn usage() -> String
+
+pub fn width(String) -> Int32
+
+pub fn wrap(String, Int32) -> Array[String]
+
+// Errors
+
+// Types and methods
+pub(all) enum Align {
+  Left
+  Right
+  Center
+}
+
+// Type aliases
+
+// Traits
